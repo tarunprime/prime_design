@@ -1,0 +1,110 @@
+/**
+ * Prime Design System — CSS Custom Properties
+ * Extracted from pg_demosite /public/backend/css/adminlte-custom.css
+ * Use as the root stylesheet for all Laravel applications.
+ */
+
+:root,
+[data-bs-theme="light"] {
+  /* ===== Brand Colors ===== */
+  --primary: #6673fc;
+  --secondary: #64748b;
+  --success: #3fcc7e;
+  --info: #4abad2;
+  --warning: #facc15;
+  --danger: #e44f56;
+  --light: #f4f6f9;
+  --dark: #222c3c;
+
+  /* ===== Bootstrap Mapping ===== */
+  --bs-primary: var(--primary);
+  --bs-secondary: var(--secondary);
+  --bs-success: var(--success);
+  --bs-info: var(--info);
+  --bs-warning: var(--warning);
+  --bs-danger: var(--danger);
+  --bs-light: var(--light);
+  --bs-dark: var(--dark);
+
+  /* ===== Layout ===== */
+  --topbar-height: 48px;
+
+  /* ===== Surfaces ===== */
+  --surface-bg: #ffffff;
+  --surface-secondary: #f8fafc;
+  --surface-hover: #f1f5f9;
+  --surface-active: #e2e8f0;
+  --surface-border: #e2e8f0;
+  --surface-border-light: #f1f5f9;
+
+  /* ===== Text ===== */
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --text-link: #3b82f6;
+
+  /* ===== Shadows ===== */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+
+  /* ===== Pastel Backgrounds ===== */
+  --prime-bg-primary: #e6f3ff;
+  --prime-bg-success: #def7ec;
+  --prime-bg-warning: #fef3c7;
+  --prime-bg-danger: #fee2e2;
+  --prime-bg-info: #e9d8fd;
+  --prime-bg-secondary: #f3f4f6;
+  --prime-bg-indigo: #e0e7ff;
+  --prime-bg-orange: #ffedd5;
+
+  /* ===== Pastel Borders ===== */
+  --prime-border-primary: #4299e1;
+  --prime-border-success: #10b981;
+  --prime-border-warning: #f59e0b;
+  --prime-border-danger: #dc2626;
+  --prime-border-info: #9f7aea;
+  --prime-border-secondary: #6b7280;
+  --prime-border-indigo: #6366f1;
+  --prime-border-orange: #d97706;
+
+  /* ===== Pastel Text ===== */
+  --prime-text-primary: #2c5282;
+  --prime-text-success: #03543f;
+  --prime-text-warning: #92400e;
+  --prime-text-danger: #991b1b;
+  --prime-text-info: #553c9a;
+  --prime-text-secondary: #4b5563;
+  --prime-text-indigo: #3730a3;
+  --prime-text-orange: #9a3412;
+  --prime-text-purple: #6b46c1;
+  --prime-text-muted: #6b7280;
+
+  /* ===== Structural ===== */
+  --prime-card-border: #e5e7eb;
+  --prime-card-header-bg: #f9fafb;
+  --prime-table-header-bg: #ffffff;
+  --prime-table-hover: #f9fafb;
+  --prime-progress-track: #edf2f7;
+  --prime-input-border: #e2e8f0;
+  --prime-input-focus: #b8d9ff;
+}
+
+/* ===== Dark Mode ===== */
+[data-bs-theme="dark"] {
+  --surface-bg: #1e1e2d;
+  --surface-secondary: #252536;
+  --surface-hover: #2a2a3d;
+  --surface-active: #323248;
+  --surface-border: #323248;
+  --surface-border-light: #2a2a3d;
+
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-link: #60a5fa;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
